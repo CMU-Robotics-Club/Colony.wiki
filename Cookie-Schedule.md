@@ -3,10 +3,10 @@
 * 10/9/14 - Al
 * 10/16/14 - Edward
 * 10/23/14 - Drew
-* 10/30/14 :ghost: - Jess
-* 11/6/14 - 
-* 11/13/14 - 
-* 11/20/14 - 
+* 10/30/14 :ghost: - Marie
+* 11/6/14 - Bill Chang
+* 11/13/14 - Shouvik
+* 11/20/14 - Katherine
 * 11/27/14 - _gobble gobble gobble_
 * 12/4/14 -
 * 12/11/14 -
